@@ -9,10 +9,8 @@
     <form action="math.php" method="post">
         <label>x</label>
         <input type="text" name="x">
-        <input type="submit" value="total">
         <label>y</label>
         <input type="text" name="y">
-        <input type="submit" value="total">
         <label>z</label>
         <input type="text" name="z">
         <input type="submit" value="total">
@@ -29,7 +27,11 @@ $total = null;
 // $total = ceil($x)
 //$total= rand(1,100);
 //$total = pi()
-$total=min($x,$y,$z);
+//$total=min($x,$y,$z);
+// $total=max($x,$y,$z);
 //$total = abs($x);
+// $total = sqrt($x);  
+// $total = pow($x,$y);   
+// $total = pi($x);
  echo $total;
 ?>
